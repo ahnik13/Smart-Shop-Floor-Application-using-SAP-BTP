@@ -1,1 +1,3 @@
-# Smart-Shop-Floor-Application-using-SAP-BTP
+# Smart Shop Floor Application on SAP BTP
+
+This project is a side-by-side extension built on SAP Business Technology Platform (SAP BTP) to modernize assembly line operations for an automobile manufacturing company. By adopting a "Keep the Core Clean" architecture, the solution bridges the gap between robust SAP S/4HANA backend planning and agile, mobile-friendly factory floor execution. It features a custom SAP Fiori mobile application built with the SAP Cloud Application Programming (CAP) model, allowing workers to easily process production orders and confirm material consumption via standard OData APIs. Furthermore, it integrates SAP HANA Cloud and SAP Analytics Cloud to provide floor managers with real-time production dashboards, ensuring efficient resource utilization and mitigating delays without disrupting the core ERP system.
